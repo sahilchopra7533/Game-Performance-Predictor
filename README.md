@@ -120,3 +120,9 @@ The training script uses an 80/20 stratified train-test split. It compares four 
 **Sahil Chopra**
 
 [GitHub Profile](https://github.com/sahilchopra7533)
+
+## Screenshots
+
+![Game Performance Predictor application showcase](assets/github-showcase.jpg)
+
+The showcase combines the app's input screen, prediction output, and analysis/improvement tips. Results are illustrative and depend on the project's synthetic training data.
