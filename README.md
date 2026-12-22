@@ -123,6 +123,19 @@ The training script uses an 80/20 stratified train-test split. It compares four 
 
 ## Screenshots
 
-![Game Performance Predictor application showcase](assets/github-showcase.jpg)
+### Application Interface
+The main screen where users enter gaming performance details.
 
-The showcase combines the app's input screen, prediction output, and analysis/improvement tips. Results are illustrative and depend on the project's synthetic training data.
+![Game Performance Predictor application interface](assets/Screenshot%202026-12-21%20214055.png)
+
+### Prediction Output
+Displays the model's predicted outcome and estimated win probability.
+
+![Game Performance Predictor prediction output](assets/Screenshot%202026-12-21%20214448.png)
+
+### Analysis and Suggestions
+Shows additional output and gameplay improvement suggestions based on the entered values.
+
+![Game Performance Predictor analysis and suggestions](assets/Screenshot%202026-12-21%20214624.png)
+
+*Results are illustrative and depend on the project's simulated training data.*
